@@ -1,0 +1,19 @@
+# Root level ignores
+# Project-specific .gitignore files are in backend/ and Node/ directories
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files (if any at root)
+.env
+.env.*
+
